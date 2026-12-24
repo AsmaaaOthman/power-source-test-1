@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>Power Source</title>
+  <!-- The ground of the light or dark mode. These two small files come first, so the page never opens in the wrong mode -->
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="mode.css" />
+  <link rel="preload" href="style.css" as="style" />
+</head>
+<body data-page="index">
+  <!-- All the styles. Kept here, not in the head, so the ground above is drawn while this file loads -->
+  <link rel="stylesheet" href="style.css" />
+  <div id="app">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="ksa" d="M81.8 258.6L81 258.6L78.7 256.1L77.4 254.3L76 253.1L69.7 250.6L68.8 249.1L69.8 247.5L70.4 249.1L71.6 249.9L76.8 252.2L82.6 257L83.6 257.4L81.8 258.6ZM248.2 562.7L250.7 562.9L249.7 561.8L249.4 561.3L250.6 559.7L254.1 563L254 566.8L253.8 567.7L252.8 566.8L252.1 566.1L251.9 565.2L250.9 564.2L247.4 564.8L245.3 563.8L242.1 560.5L241.3 558.2L242.6 557.8L244 556.6L244.8 554.8L244 552.9L245.9 553.2L246.9 555.1L247.1 559.6L247.4 560.5L246.8 561.5L248.2 562.7ZM575 484.3L567.2 485.4L559.8 486.5L551.5 487.7L541.3 489.1L533.4 490.2L521.9 491.9L511.5 493.3L501.9 494.7L492.1 496.1L483.9 497.3L478.9 498.7L473.2 501.6L464.2 506.2L455.1 510.9L450.5 513.3L445.6 519.5L443.1 522.6L438.5 528.3L435.1 532.5L431.1 537.6L429.4 542.2L426.6 549.1L424.3 550.9L420.4 553.2L416.9 554.8L411.3 554.6L408.3 550.3L404.9 545.8L403.2 543.9L401.8 543.8L396.3 544.4L389.5 545.1L381.8 544.3L372.7 543.4L364.2 542.7L360 542.1L354.5 539.1L353 538.5L351.5 538.4L345 538.3L338.4 538.2L331.8 539.2L325.6 538.8L319.1 539.3L316.8 540.5L314.3 540.4L312.7 541.4L311.4 541.9L309.6 541L307.6 541.2L304.6 540.5L302.6 538.6L300.9 536.8L299 535.9L296.9 535.3L295 535.3L292.6 536.4L291.2 537.4L287.6 540.7L287.5 541.9L289.1 543.9L288.5 544.8L286.4 546L285.8 549.1L285.5 550.9L285.1 555L286 558.2L287.3 559.4L287.5 560.8L286.7 563.6L284.7 564.5L283.3 567.1L282.4 568.4L280.9 569.8L274.7 574.5L274.4 571.7L272.5 567.7L272.4 564.8L271.4 562L269.8 559.8L266.7 557.5L266.4 554.4L264.1 551.3L261.2 548.8L259.4 544.2L258.2 538.1L250.4 530L240.5 522.6L237.4 518.4L232.5 509.9L230 503.1L223.4 495.3L223.2 492.3L222.1 488.7L220.6 484.6L219.7 481.3L213 467.2L210.9 465L209 461.8L208.6 459.4L208 458L203.4 455.7L198.9 449.7L185.8 440.2L179.4 439.3L174.3 435.9L170.5 431.4L166.5 423.8L159.4 415.5L153.6 403.7L155.4 399.4L155.3 396.4L153.4 391.2L151.4 387.3L150 383.6L151.2 378.2L151.6 372.2L152.7 369L153.6 365.5L152.5 358.5L150.5 354.7L150.7 352.2L148.5 350.9L146.6 348.2L148.5 348.2L145.1 344.4L143.8 342.3L142.5 337.1L140.8 333.2L135.5 324.1L133 318.6L127.2 311.5L120.9 306.3L117.1 303.9L115.2 301.7L111.9 301.6L108.3 298.5L105.9 298.4L102.8 297.9L99.2 291.9L96.1 286.3L90.9 278.9L92.2 276.9L93.7 273.8L93 269.7L92.2 267L90 261.9L82.4 249.2L80.4 247.4L77.3 245.2L75.4 239.7L74.4 234.7L69.2 232.3L60.5 214.5L55.4 208.2L53.3 204L47.5 197L44.6 190.1L38.6 183.7L33.4 172.6L25.6 161.4L22.1 159.5L14 158.7L10.5 157.9L7.3 160.3L7.1 157.2L9.3 152.9L12.4 143.9L13.1 135.9L18 112.3L25 113.5L30.7 114.5L39.1 116L47.8 117.5L52.9 118.4L54.5 118L61.6 112.2L68 106.9L71.7 100.5L75.4 94.3L77 92.9L82.7 91.8L91.6 89.9L100.5 88.1L101 87.5L103.2 82.5L105.8 76.1L106.3 75.4L106.9 74.8L113.3 71.1L117.1 69L111.6 62.6L106.5 56.5L100.7 49.7L95.9 44.4L88.4 36.4L83.7 31.1L92.1 28.7L101.2 26L110.3 23.3L121.4 20L130 17.5L143 13.7L149.2 11.8L150.4 11.3L155.2 6.8L162.5 8L173.5 10L184.1 11.8L195.2 13.9L198.9 15.7L209.6 22.1L216.7 26.3L224.8 31.3L235.1 37.3L242 41.5L251.1 46.9L258 53L267 60.7L276.6 69.2L284.6 75.7L295.7 84.8L306.6 93.6L317.2 102.3L325.8 109.2L336.6 117.9L337.5 118.3L348.3 119.2L363.1 120.6L377.8 121.9L391.1 123.1L396.8 121.9L403.1 122.7L411.6 123.8L416.6 124.5L426.3 125.9L429.2 131.6L430.3 135.5L431.2 139.4L434.1 142.9L440.7 142.8L446.4 142.8L453.6 142.6L459.4 142.6L461.1 146.1L462 149.6L465.4 157.8L470.2 164.2L471.3 166.6L472.1 170.1L471.3 171.4L470.9 172.9L474.5 176.4L480.5 179.4L482.7 180.2L485.3 181.5L483.3 183.5L486.8 188.2L490.8 192.9L495.2 194L501.1 201.2L509.8 205.9L515.2 212L514.7 212.1L513.1 211.5L511.2 210.7L510.6 211.4L510.6 214L511.2 216.9L513.9 219.5L516.4 221.4L517.3 224.9L515.3 232.5L514.7 232.5L513.4 231.8L512 231.7L511.3 232.1L513 237.6L514.5 241.7L516.5 245L518.1 249.9L519.4 251.9L525.2 257.1L526.9 261.3L528.5 269.3L532 273.7L534 277.1L536.6 280L538.3 283.9L540.6 287L541.9 287.8L543.7 288.1L546 288.1L548.8 287.3L551.7 286.6L554.1 288.1L556.4 287.9L556.6 289.3L555.1 291.2L553.1 296.1L555.9 296.9L558.5 297.3L560.5 298.1L561.6 298.1L561.6 299.1L561.7 303.8L562.4 305.5L563.6 307.1L565.4 309.4L567.1 311.8L569 314.1L570.8 316.4L572.5 318.8L574.4 321.2L576.2 323.5L578 325.8L579.7 328.2L581.6 330.5L583.4 332.8L585.1 335.1L587 337.5L588.8 339.8L590.6 342.1L592.3 344.5L593.9 346.4L596.6 346.8L597.5 346.9L600 347.2L603.8 347.7L608.8 348.4L614.7 349.2L621.3 350L628.4 350.9L635.7 351.9L643 352.9L649.9 353.8L656.5 354.7L662.5 355.5L667.5 356.2L671.3 356.7L673.8 357L674.6 357.1L677.2 357.5L677.7 357.3L679.9 354.5L682.3 358.5L684.3 361.8L687 366.4L689.9 371.3L692.8 375.9L694.8 379.4L693.7 382.9L692.5 386.8L691.4 390.7L690.1 394.6L688.9 398.5L687.7 402.4L686.5 406.3L685.4 410.2L684.1 414.1L682.9 417.9L681.7 421.8L680.5 425.7L679.4 429.5L678.2 433.4L676.9 437.3L675.7 441.1L674.5 445L673.1 449.6L669.6 450.8L664 452.8L658.4 454.8L652.7 456.8L647.1 458.9L641.4 460.9L635.9 462.9L630.2 464.8L624.6 466.8L618.9 468.8L613.3 470.8L607.8 472.8L602.1 474.8L596.4 476.8L590.8 478.7L585.3 480.7L579.6 482.7L575 484.3Z" /></defs></svg>
+    <a class="skip" href="#main">انتقل إلى المحتوى</a>
+    <aside class="ann" aria-label="اعتمادات الشركة">
+      <a href="about.html#ct" class="on">
+        <b>
+          <i style="--n:0">تصنيف</i>
+          <i style="--n:1">الدرجة</i>
+          <i style="--n:2">الثانية</i>
+          <span><i style="--n:3">من</i> <i style="--n:4">وزارة</i> <i style="--n:5">البلديات</i> <i style="--n:6">والإسكان</i></span>
+        </b>
+        <em style="--n:7">اطّلع على الشهادات</em>
+      </a>
+      <a href="about.html#ct">
+        <b>
+          <i style="--n:0">أربع</i>
+          <i style="--n:1">شهادات</i>
+          <i style="--n:2">ISO</i>
+          <i style="--n:3">سارية</i>
+        </b>
+        <em style="--n:4">اطّلع على الشهادات</em>
+      </a>
+      <a href="products.html">
+        <b>
+          <i style="--n:0">معدات</i>
+          <i style="--n:1">أصلية</i>
+          <span><i style="--n:2">بضمان</i> <i style="--n:3">المصنّع</i></span>
+        </b>
+        <em style="--n:4">تصفّح المنتجات</em>
+      </a>
+    </aside>
+
+    <!-- Header and main menu -->
+    <header>
+      <div class="head">
+        <div class="wrap">
+          <a class="logo" href="index.html">
+            <img loading="lazy" decoding="async" src="assets/logo-on-dark.png" alt="Power Source" />
+          </a>
+          <nav class="nav" aria-label="الموقع">
+            <ul>
+              <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+              <li><a href="about.html">عن الشركة</a></li>
+              <li><a href="services.html">الخدمات</a></li>
+              <li class="has">
+                <button data-dd aria-expanded="false">المشاريع<svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
+                <div class="dd dd--j">
+                  <figure>
+                    <img src="assets/projects/j22.webp" decoding="sync" alt="" />
+                    <figcaption>56 مشروعاً مرجعياً</figcaption>
+                  </figure>
+                  <div class="dd__l">
+                    <a href="projects.html#gov" class="sct" data-k="projects/gov" data-im="assets/projects/j14.webp" data-cap="11 مشروعاً">
+                      <span>جهات حكومية</span>
+                      <small>11 مشروعاً</small>
+                    </a>
+                    <a href="projects.html#health" class="sct" data-k="projects/health" data-im="assets/projects/j12.webp" data-cap="9 مشاريع">
+                      <span>الصحة</span>
+                      <small>9 مشاريع</small>
+                    </a>
+                    <a href="projects.html#edu" class="sct" data-k="projects/edu" data-im="assets/projects/j48.webp" data-cap="7 مشاريع">
+                      <span>التعليم</span>
+                      <small>7 مشاريع</small>
+                    </a>
+                    <a href="projects.html#com" class="sct" data-k="projects/com" data-im="assets/projects/j56.webp" data-cap="7 مشاريع">
+                      <span>تجاري ومالي</span>
+                      <small>7 مشاريع</small>
+                    </a>
+                    <a href="projects.html#trans" class="sct" data-k="projects/trans" data-im="assets/projects/j40.webp" data-cap="5 مشاريع">
+                      <span>النقل</span>
+                      <small>5 مشاريع</small>
+                    </a>
+                    <a href="projects.html#ind" class="sct" data-k="projects/ind" data-im="assets/projects/j9.webp" data-cap="5 مشاريع">
+                      <span>الصناعة</span>
+                      <small>5 مشاريع</small>
+                    </a>
+                    <a href="projects.html#dest" class="sct" data-k="projects/dest" data-im="assets/projects/j7.webp" data-cap="4 مشاريع">
+                      <span>الوجهات الكبرى</span>
+                      <small>4 مشاريع</small>
+                    </a>
+                    <a href="projects.html#sport" class="sct" data-k="projects/sport" data-im="assets/projects/j4.webp" data-cap="3 مشاريع">
+                      <span>الرياضة</span>
+                      <small>3 مشاريع</small>
+                    </a>
+                    <a href="projects.html#holy" class="sct" data-k="projects/holy" data-im="assets/projects/j53.webp" data-cap="3 مشاريع">
+                      <span>المشاعر والحرم</span>
+                      <small>3 مشاريع</small>
+                    </a>
+                    <a href="projects.html#res" class="sct" data-k="projects/res" data-im="assets/projects/j15.webp" data-cap="مشروعان">
+                      <span>سكني</span>
+                      <small>مشروعان</small>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li class="has">
+                <button data-dd aria-expanded="false">المنتجات<svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
+                <div class="dd dd--p">
+                  <div class="dv5">
+                    <figure>
+                      <div><img src="assets/site/mv.webp" decoding="sync" alt="" /></div>
+                      <figcaption>الطاقة والكهرباء</figcaption>
+                    </figure>
+                    <div>
+                      <a href="products.html#1" class="dd__t" data-k="products/1" data-im="assets/site/mv.webp" data-cap="الطاقة والكهرباء">
+                        <span>الطاقة والكهرباء</span>
+                      </a>
+                      <a href="products.html#1-1" data-k="products/1/1" data-im="assets/site/mv.webp" data-cap="لوحات الجهد المتوسط ووحدات RMU">
+                        <span>لوحات الجهد المتوسط ووحدات RMU</span>
+                      </a>
+                      <a href="products.html#1-2" data-k="products/1/2" data-im="assets/site/lv.webp" data-cap="لوحات الجهد المنخفض والتوزيع الرئيسية">
+                        <span>لوحات الجهد المنخفض والتوزيع الرئيسية</span>
+                      </a>
+                      <a href="products.html#1-3" data-k="products/1/3" data-im="assets/site/voltage.webp" data-cap="لوحات التوزيع الفرعية والنهائية">
+                        <span>لوحات التوزيع الفرعية والنهائية</span>
+                      </a>
+                      <a href="products.html#1-4" data-k="products/1/4" data-im="assets/site/conduit.webp" data-cap="كابلات القوى والتحكم">
+                        <span>كابلات القوى والتحكم</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="dv5">
+                    <figure>
+                      <div><img src="assets/site/hero-cam.webp" decoding="sync" alt="" /></div>
+                      <figcaption>السلامة والأمن</figcaption>
+                    </figure>
+                    <div>
+                      <a href="products.html#2" class="dd__t" data-k="products/2" data-im="assets/site/hero-cam.webp" data-cap="السلامة والأمن">
+                        <span>السلامة والأمن</span>
+                      </a>
+                      <a href="products.html#2-1" data-k="products/2/1" data-im="assets/site/fire-call.webp" data-cap="إنذار الحريق والإخلاء الصوتي">
+                        <span>إنذار الحريق والإخلاء الصوتي</span>
+                      </a>
+                      <a href="products.html#2-2" data-k="products/2/2" data-im="assets/site/detect.webp" data-cap="إنذار الاقتحام">
+                        <span>إنذار الاقتحام</span>
+                      </a>
+                      <a href="products.html#2-3" data-k="products/2/3" data-im="assets/site/cctv.webp" data-cap="المراقبة بالكاميرات">
+                        <span>المراقبة بالكاميرات</span>
+                      </a>
+                      <a href="products.html#2-4" data-k="products/2/4" data-im="assets/site/finger.webp" data-cap="التحكم في الدخول">
+                        <span>التحكم في الدخول</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="dv5">
+                    <figure>
+                      <div><img src="assets/site/infra.webp" decoding="sync" alt="" /></div>
+                      <figcaption>الشبكات والاتصالات</figcaption>
+                    </figure>
+                    <div>
+                      <a href="products.html#3" class="dd__t" data-k="products/3" data-im="assets/site/infra.webp" data-cap="الشبكات والاتصالات">
+                        <span>الشبكات والاتصالات</span>
+                      </a>
+                      <a href="products.html#3-1" data-k="products/3/1" data-im="assets/site/fiber.webp" data-cap="شبكات البيانات والتمديدات المهيكلة">
+                        <span>شبكات البيانات والتمديدات المهيكلة</span>
+                      </a>
+                      <a href="products.html#3-2" data-k="products/3/2" data-im="assets/models/fw.webp" data-cap="الأمن السيبراني">
+                        <span>الأمن السيبراني</span>
+                      </a>
+                      <a href="products.html#3-3" data-k="products/3/3" data-im="assets/models/cloud.webp" data-cap="الخدمات السحابية">
+                        <span>الخدمات السحابية</span>
+                      </a>
+                      <a href="products.html#3-4" data-k="products/3/4" data-im="assets/models/phone.webp" data-cap="الهاتف عبر الشبكة">
+                        <span>الهاتف عبر الشبكة</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="dv5">
+                    <figure>
+                      <div><img src="assets/models/bms.webp" decoding="sync" alt="" /></div>
+                      <figcaption>المباني الذكية</figcaption>
+                    </figure>
+                    <div>
+                      <a href="products.html#4" class="dd__t" data-k="products/4" data-im="assets/models/bms.webp" data-cap="المباني الذكية">
+                        <span>المباني الذكية</span>
+                      </a>
+                      <a href="products.html#4-1" data-k="products/4/1" data-im="assets/models/bms.webp" data-cap="إدارة المباني BMS">
+                        <span>إدارة المباني BMS</span>
+                      </a>
+                      <a href="products.html#4-2" data-k="products/4/2" data-im="assets/models/knx.webp" data-cap="KNX وأتمتة المنازل">
+                        <span>KNX وأتمتة المنازل</span>
+                      </a>
+                      <a href="products.html#4-3" data-k="products/4/3" data-im="assets/site/meeting.webp" data-cap="إدارة غرف الضيوف">
+                        <span>إدارة غرف الضيوف</span>
+                      </a>
+                      <a href="products.html#4-4" data-k="products/4/4" data-im="assets/site/clock.webp" data-cap="الساعة المركزية">
+                        <span>الساعة المركزية</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="dv5">
+                    <figure>
+                      <div><img src="assets/site/av.webp" decoding="sync" alt="" /></div>
+                      <figcaption>الصوتيات والمرئيات</figcaption>
+                    </figure>
+                    <div>
+                      <a href="products.html#5" class="dd__t" data-k="products/5" data-im="assets/site/av.webp" data-cap="الصوتيات والمرئيات">
+                        <span>الصوتيات والمرئيات</span>
+                      </a>
+                      <a href="products.html#5-1" data-k="products/5/1" data-im="assets/site/pa.webp" data-cap="النداء العام">
+                        <span>النداء العام</span>
+                      </a>
+                      <a href="products.html#5-2" data-k="products/5/2" data-im="assets/site/sound.webp" data-cap="أنظمة الصوت">
+                        <span>أنظمة الصوت</span>
+                      </a>
+                      <a href="products.html#5-3" data-k="products/5/3" data-im="assets/site/led.webp" data-cap="شاشات LED والشاشات الذكية">
+                        <span>شاشات LED والشاشات الذكية</span>
+                      </a>
+                      <a href="products.html#5-4" data-k="products/5/4" data-im="assets/site/sign.webp" data-cap="اللوحات الإرشادية">
+                        <span>اللوحات الإرشادية</span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="dv5">
+                    <figure>
+                      <div><img src="assets/site/nurse.webp" decoding="sync" alt="" /></div>
+                      <figcaption>الرعاية الصحية والمرافق</figcaption>
+                    </figure>
+                    <div>
+                      <a href="products.html#6" class="dd__t" data-k="products/6" data-im="assets/site/nurse.webp" data-cap="الرعاية الصحية والمرافق">
+                        <span>الرعاية الصحية والمرافق</span>
+                      </a>
+                      <a href="products.html#6-1" data-k="products/6/1" data-im="assets/site/nurse.webp" data-cap="استدعاء التمريض">
+                        <span>استدعاء التمريض</span>
+                      </a>
+                      <a href="products.html#6-2" data-k="products/6/2" data-im="assets/site/parking.webp" data-cap="إدارة المواقف">
+                        <span>إدارة المواقف</span>
+                      </a>
+                      <a href="products.html#6-3" data-k="products/6/3" data-im="assets/models/util.webp" data-cap="قياس المرافق">
+                        <span>قياس المرافق</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><a href="contact.html">تواصل</a></li>
+            </ul>
+          </nav>
+          <div class="acts">
+            <button data-seek aria-label="ابحث في المتجر" title="ابحث في المتجر">
+              <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6" /><path d="m16 16 5 5" /></svg>
+            </button>
+            <button class="lng" data-lang lang="en">English</button>
+            <button data-theme-to aria-label="الوضع الفاتح" title="فاتح">
+              <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" /></svg>
+            </button>
+            <button class="q" data-open aria-label="طلب العرض" title="طلب العرض">
+              <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5" /></svg>
+              <b data-n="q"></b>
+            </button>
+            <a class="cartl" href="cart.html" aria-label="السلة" title="السلة">
+              <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h3l2.5 11H18l2.5-8H7" /><circle cx="9.5" cy="19.5" r="1.5" /><circle cx="16.5" cy="19.5" r="1.5" /></svg>
+              <b data-n="c"></b>
+            </a>
+            <a class="st" href="shop.html">المتجر</a>
+            <button class="mb" data-menu aria-expanded="false" aria-controls="dm" aria-label="القائمة">
+              <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="mnu" id="dm" hidden>
+          <nav aria-label="القائمة">
+            <ul>
+              <li><div><a href="index.html" aria-current="page"><span>الرئيسية</span></a></div></li>
+              <li>
+                <div><a href="about.html"><span>عن الشركة</span></a><button data-sub aria-expanded="false" aria-label="أقسام عن الشركة"><svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button></div>
+                <ul hidden>
+                  <li><a href="about.html#co" data-k="about/co"><span>الشركة</span></a></li>
+                  <li><a href="about.html#vm" data-k="about/vm"><span>الرؤية والقيم</span></a></li>
+                  <li><a href="about.html#st" data-k="about/st"><span>المحطات</span></a></li>
+                  <li><a href="about.html#ld" data-k="about/ld"><span>القيادة</span></a></li>
+                  <li><a href="about.html#ct" data-k="about/ct"><span>الشهادات والتراخيص</span></a></li>
+                  <li><a href="about.html#cn" data-k="about/cn"><span>اعتمادات الاستشاريين</span></a></li>
+                </ul>
+              </li>
+              <li><div><a href="services.html"><span>الخدمات</span></a></div></li>
+              <li>
+                <div><a href="projects.html"><span>المشاريع</span></a><button data-sub aria-expanded="false" aria-label="أقسام المشاريع"><svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button></div>
+                <ul hidden>
+                  <li><a href="projects.html#gov" data-k="projects/gov"><span>جهات حكومية</span></a></li>
+                  <li><a href="projects.html#health" data-k="projects/health"><span>الصحة</span></a></li>
+                  <li><a href="projects.html#edu" data-k="projects/edu"><span>التعليم</span></a></li>
+                  <li><a href="projects.html#com" data-k="projects/com"><span>تجاري ومالي</span></a></li>
+                  <li><a href="projects.html#trans" data-k="projects/trans"><span>النقل</span></a></li>
+                  <li><a href="projects.html#ind" data-k="projects/ind"><span>الصناعة</span></a></li>
+                  <li><a href="projects.html#dest" data-k="projects/dest"><span>الوجهات الكبرى</span></a></li>
+                  <li><a href="projects.html#sport" data-k="projects/sport"><span>الرياضة</span></a></li>
+                  <li><a href="projects.html#holy" data-k="projects/holy"><span>المشاعر والحرم</span></a></li>
+                  <li><a href="projects.html#res" data-k="projects/res"><span>سكني</span></a></li>
+                </ul>
+              </li>
+              <li>
+                <div><a href="products.html"><span>المنتجات</span></a><button data-sub aria-expanded="false" aria-label="أقسام المنتجات"><svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button></div>
+                <ul hidden>
+                  <li><a href="products.html#1" data-k="products/1"><span>الطاقة والكهرباء</span></a></li>
+                  <li><a href="products.html#2" data-k="products/2"><span>السلامة والأمن</span></a></li>
+                  <li><a href="products.html#3" data-k="products/3"><span>الشبكات والاتصالات</span></a></li>
+                  <li><a href="products.html#4" data-k="products/4"><span>المباني الذكية</span></a></li>
+                  <li><a href="products.html#5" data-k="products/5"><span>الصوتيات والمرئيات</span></a></li>
+                  <li><a href="products.html#6" data-k="products/6"><span>الرعاية الصحية والمرافق</span></a></li>
+                </ul>
+              </li>
+              <li>
+                <div><a href="shop.html"><span>المتجر</span></a><button data-sub aria-expanded="false" aria-label="أقسام المتجر"><svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button></div>
+                <ul hidden>
+                  <li><a href="store.html?section=ups" data-k="store/ups"><span>أنظمة UPS</span></a></li>
+                  <li><a href="store.html?section=tx" data-k="store/tx"><span>المحولات</span></a></li>
+                  <li><a href="store.html?section=gen" data-k="store/gen"><span>المولدات</span></a></li>
+                  <li><a href="store.html?section=net" data-k="store/net"><span>محولات الشبكة</span></a></li>
+                  <li><a href="store.html?section=cctv" data-k="store/cctv"><span>المراقبة</span></a></li>
+                  <li><a href="store.html?section=cool" data-k="store/cool"><span>التكييف الدقيق</span></a></li>
+                </ul>
+              </li>
+              <li><div><a href="contact.html"><span>تواصل</span></a></div></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <i class="scr" aria-hidden="true"></i>
+    </header>
+
+    <!-- Page content -->
+    <main id="main" tabindex="-1" style="outline:0">
+      <section class="hx">
+        <div class="hx__c" aria-hidden="true">
+          <picture data-v class="on"><img src="assets/scene/p0.webp" alt="" /></picture>
+          <picture data-v><img src="assets/scene/p1.webp" alt="" /></picture>
+          <picture data-v><img src="assets/scene/p2.webp" alt="" /></picture>
+          <picture data-v><img src="assets/scene/p3.webp" alt="" /></picture>
+        </div>
+        <div class="hx__t on">
+          <h1>نُغذّي البنية التحتية، ونهندس الموثوقية</h1>
+          <p>نصمم ونورّد ونركّب منظومات الكهرباء والتيار المنخفض للمشاريع في المملكة.</p>
+          <div class="row">
+            <a class="ps-btn ps-btn--primary ps-btn--lg" href="quote.html">اطلب عرض سعر</a>
+            <a class="ps-btn ps-btn--secondary ps-btn--lg" href="projects.html">شاهد المشاريع</a>
+          </div>
+        </div>
+        <div class="hx__n" role="group" aria-label="معدات مسار الكهرباء">
+          <button data-sl="0" aria-pressed="true"><span>الجهد المتوسط</span><i></i></button>
+          <button data-sl="1" aria-pressed="false"><span>المحولات</span><i></i></button>
+          <button data-sl="2" aria-pressed="false"><span>الجهد المنخفض</span><i></i></button>
+          <button data-sl="3" aria-pressed="false"><span>الطاقة الاحتياطية</span><i></i></button>
+        </div>
+      </section>
+      <section class="tw">
+        <article class="tw__a ov">
+          <div class="ov__m"><img loading="lazy" decoding="async" src="assets/site/hero-cam.webp" alt="" /></div>
+          <div class="ov__c"><a class="ps-btn ps-btn--primary ps-btn--lg" href="services.html">خدماتنا</a></div>
+          <div class="ov__n">
+            <h2>عقد واحد وفريق كهرباء مسؤول واحد</h2>
+            <p>استشارة وتصميم وتوريد وتركيب واختبار ودعم.</p>
+          </div>
+        </article>
+        <a class="ov" href="products.html#1">
+          <div class="ov__m"><img loading="lazy" decoding="async" src="assets/site/mv.webp" alt="" /></div>
+          <span class="ov__c" aria-hidden="true"><span class="ps-btn ps-btn--primary">اعرف المزيد</span></span>
+          <div class="ov__n"><h2>الطاقة والكهرباء</h2><p>لوحات وكابلات وإنارة ومواد تأسيس.</p></div>
+        </a>
+        <a class="ov" href="products.html#2">
+          <div class="ov__m"><img loading="lazy" decoding="async" src="assets/site/fiber.webp" alt="" /></div>
+          <span class="ov__c" aria-hidden="true"><span class="ps-btn ps-btn--primary">اعرف المزيد</span></span>
+          <div class="ov__n"><h2>أنظمة التيار المنخفض</h2><p>إنذار حريق ومراقبة وشبكات وإدارة مبانٍ.</p></div>
+        </a>
+      </section>
+      <section class="imp ab" id="about">
+        <div class="ab__t">
+          <div class="hd"><div><h2>شركة سعودية لهندسة الطاقة والكهرباء</h2></div></div>
+          <p>بدأنا في الرياض عام 2014 لتكامل أنظمة الإمداد الكهربائي لقطاع الطاقة. نخدم اليوم الوزارات والمستشفيات والجامعات والمطارات والمدن الصناعية.</p>
+          <p>عقد واحد وفريق كهرباء مسؤول واحد، من الاستشارة والتصميم إلى الاختبار والدعم.</p>
+          <a class="more" href="about.html">تعرّف على الشركة<svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+        </div>
+        <figure><img loading="lazy" decoding="async" src="assets/site/hero-power.webp" alt="" /></figure>
+        <div class="ab__n">
+          <p>
+            <b><span aria-hidden="true" data-count="44">44</span><span class="vh">44</span></b>
+            <span>مشروعاً مكتملاً</span>
+          </p>
+          <img loading="lazy" decoding="async" src="assets/projects/j38.webp" alt="" />
+        </div>
+        <div class="ab__n">
+          <p>
+            <b><span aria-hidden="true" data-count="12">12</span><span class="vh">12</span></b>
+            <span>مشروعاً قيد التنفيذ</span>
+          </p>
+          <img loading="lazy" decoding="async" src="assets/projects/j3.webp" alt="" />
+        </div>
+        <div class="ab__n">
+          <p>
+            <b><span aria-hidden="true" data-count="21">21</span><span class="vh">21</span></b>
+            <span>مدينة وموقعاً داخل المملكة</span>
+          </p>
+          <img loading="lazy" decoding="async" src="assets/projects/j22.webp" alt="" />
+        </div>
+      </section>
+      <section class="wrap sc">
+        <div class="hd">
+          <div><h2>خدماتنا من الفكرة إلى التشغيل</h2></div>
+          <div class="ctl" data-for="svc">
+            <button data-roll="svc:-1" aria-label="السابق">
+              <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
+            </button>
+            <button data-roll="svc:1" aria-label="التالي">
+              <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+            </button>
+          </div>
+        </div>
+        <ul class="crs p3" id="svc" data-crs>
+          <li class="kc">
+            <a class="ov" href="services.html">
+              <span class="ov__m rm">
+                <img loading="lazy" decoding="async" class="v3" src="assets/scene/vd-consult.webp" alt="" />
+              </span>
+              <span class="ov__c" aria-hidden="true"><span class="ps-btn ps-btn--primary">اعرف المزيد</span></span>
+              <div class="ov__n"><h3>الاستشارة</h3><p>عرض فني ومالي مطابق</p></div>
+            </a>
+          </li>
+          <li class="kc">
+            <a class="ov" href="services.html">
+              <span class="ov__m rm">
+                <img loading="lazy" decoding="async" class="v3" src="assets/scene/vd-design.webp" alt="" />
+              </span>
+              <span class="ov__c" aria-hidden="true"><span class="ps-btn ps-btn--primary">اعرف المزيد</span></span>
+              <div class="ov__n"><h3>التصميم</h3><p>ملف فني جاهز لاعتماد الاستشاري</p></div>
+            </a>
+          </li>
+          <li class="kc">
+            <a class="ov" href="services.html">
+              <span class="ov__m rm">
+                <img loading="lazy" decoding="async" class="v3" src="assets/scene/vd-supply.webp" alt="" />
+              </span>
+              <span class="ov__c" aria-hidden="true"><span class="ps-btn ps-btn--primary">اعرف المزيد</span></span>
+              <div class="ov__n"><h3>التوريد</h3><p>معدات أصلية بضمان المصنّع</p></div>
+            </a>
+          </li>
+          <li class="kc">
+            <a class="ov" href="services.html">
+              <span class="ov__m rm">
+                <img loading="lazy" decoding="async" class="v3" src="assets/scene/vd-install.webp" alt="" />
+              </span>
+              <span class="ov__c" aria-hidden="true"><span class="ps-btn ps-btn--primary">اعرف المزيد</span></span>
+              <div class="ov__n"><h3>التركيب</h3><p>تركيبات مكتملة ومخططات «كما نُفّذ»</p></div>
+            </a>
+          </li>
+          <li class="kc">
+            <a class="ov" href="services.html">
+              <span class="ov__m rm">
+                <img loading="lazy" decoding="async" class="v3" src="assets/scene/vd-test.webp" alt="" />
+              </span>
+              <span class="ov__c" aria-hidden="true"><span class="ps-btn ps-btn--primary">اعرف المزيد</span></span>
+              <div class="ov__n"><h3>الاختبار والتشغيل</h3><p>سجلات الاختبار والتشغيل</p></div>
+            </a>
+          </li>
+          <li class="kc">
+            <a class="ov" href="services.html">
+              <span class="ov__m rm">
+                <img loading="lazy" decoding="async" class="v3" src="assets/scene/vd-support.webp" alt="" />
+              </span>
+              <span class="ov__c" aria-hidden="true"><span class="ps-btn ps-btn--primary">اعرف المزيد</span></span>
+              <div class="ov__n"><h3>الدعم</h3><p>وثائق التدريب والتسليم ودعم الضمان</p></div>
+            </a>
+          </li>
+        </ul>
+        <a class="more" href="services.html">كل الخدمات<svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+      </section>
+      <section class="wrap sc" id="h-p">
+        <div class="hd">
+          <div><h2>مشاريع بارزة</h2></div>
+          <a class="more" href="projects.html">كل المشاريع<svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+        </div>
+        <div class="hsp" role="group" aria-label="نوع المشروع">
+          <button data-hs="dest" aria-pressed="true">الوجهات الكبرى<span>4</span></button>
+          <button data-hs="health" aria-pressed="false">الصحة<span>9</span></button>
+          <button data-hs="holy" aria-pressed="false">المشاعر والحرم<span>3</span></button>
+          <button data-hs="trans" aria-pressed="false">النقل<span>5</span></button>
+          <button data-hs="edu" aria-pressed="false">التعليم<span>7</span></button>
+          <button data-hs="gov" aria-pressed="false">جهات حكومية<span>11</span></button>
+          <button data-hs="ind" aria-pressed="false">الصناعة<span>5</span></button>
+          <button data-hs="com" aria-pressed="false">تجاري ومالي<span>7</span></button>
+          <button data-hs="sport" aria-pressed="false">الرياضة<span>3</span></button>
+          <button data-hs="res" aria-pressed="false">سكني<span>2</span></button>
+        </div>
+        <div class="pv">
+          <div class="pv__i">
+            <svg class="vm" viewBox="208.10000000000002 151.39999999999998 380 285" preserveAspectRatio="xMidYMid slice" role="img" aria-label="الموقع: الدرعية">
+              <use href="#ksa" />
+              <circle class="q" cx="417.4" cy="308.7" r="3" />
+              <circle class="q" cx="366.4" cy="245.2" r="3" />
+              <circle class="q" cx="313" cy="224.1" r="3" />
+              <circle class="q" cx="170.4" cy="291.5" r="3" />
+              <circle class="q" cx="156.7" cy="397.4" r="3" />
+              <circle class="q" cx="119.7" cy="305.1" r="3" />
+              <circle class="q" cx="88.3" cy="250.7" r="3" />
+              <circle class="q" cx="29.4" cy="162.7" r="3" />
+              <circle class="q" cx="196.9" cy="392.5" r="3" />
+              <circle class="q" cx="513.6" cy="220.5" r="3" />
+              <circle class="q" cx="496.5" cy="258.7" r="3" />
+              <circle class="q" cx="238.5" cy="180.5" r="3" />
+              <circle class="q" cx="186.4" cy="91.7" r="3" />
+              <circle class="q" cx="216.5" cy="50.7" r="3" />
+              <circle class="q" cx="297.3" cy="101.9" r="3" />
+              <circle class="q" cx="266.6" cy="556.8" r="3" />
+              <circle class="q" cx="279.3" cy="566.7" r="3" />
+              <circle class="q" cx="318.3" cy="536.2" r="3" />
+              <circle class="q" cx="268.2" cy="449.5" r="3" />
+              <circle class="o" cx="398.1" cy="281.4" r="24" />
+              <circle class="r" cx="398.1" cy="281.4" r="9" />
+              <text x="398.1" y="335.4" text-anchor="middle">الدرعية</text>
+            </svg>
+          </div>
+          <div class="pv__t">
+            <div class="pv__x">
+              <span class="ps-status ps-status--ok">مكتمل</span>
+              <h3>مشروع الدرعية</h3>
+              <dl><div><dt>العميل</dt><dd>الدرعية</dd></div><div><dt>الموقع</dt><dd>الدرعية</dd></div></dl>
+            </div>
+            <div class="ctl">
+              <button data-hx="-1" aria-label="المشروع السابق">
+                <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
+              </button>
+              <button data-hx="1" aria-label="المشروع التالي">
+                <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <ul class="pv__n" id="pvn">
+          <li><button data-hn="0" aria-pressed="true"><span>مشروع الدرعية</span></button></li>
+          <li><button data-hn="1" aria-pressed="false"><span>مشروع مسك</span></button></li>
+          <li><button data-hn="2" aria-pressed="false"><span>مشروع البحر الأحمر</span></button></li>
+          <li>
+            <button data-hn="3" aria-pressed="false">
+              <span>أعمال موقع <bdi dir="ltr" class="nb">DS-MV-01</bdi>، معسكر نيوم 2</span>
+            </button>
+          </li>
+        </ul>
+      </section>
+      <section class="stripe" id="p-k">
+        <div class="hd">
+          <div><h2>جهات وثقت بنا</h2></div>
+          <p>جهات حكومية وجامعات ومنشآت صحية وشركات خدمنا مشاريعها.</p>
+          <div class="ctl" data-for="cli">
+            <button data-roll="cli:-1" aria-label="السابق">
+              <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
+            </button>
+            <button data-roll="cli:1" aria-label="التالي">
+              <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+            </button>
+          </div>
+        </div>
+        <div>
+          <div class="lw" id="cli" data-lw>
+            <ul class="on">
+              <li style="--w:65px">
+                <img loading="lazy" decoding="async" src="assets/logos/neom-c.webp" class="c" width="116" height="150" alt="نيوم" />
+                <img loading="lazy" decoding="async" src="assets/logos/neom-d.webp" class="d" width="116" height="150" alt="نيوم" />
+              </li>
+              <li style="--w:91px">
+                <img loading="lazy" decoding="async" src="assets/logos/health-c.webp" class="c" width="165" height="150" alt="وزارة الصحة" />
+                <img loading="lazy" decoding="async" src="assets/logos/health-d.webp" class="d" width="165" height="150" alt="وزارة الصحة" />
+              </li>
+              <li style="--w:87px">
+                <img loading="lazy" decoding="async" src="assets/logos/defense-c.webp" class="c" width="155" height="150" alt="وزارة الدفاع" />
+                <img loading="lazy" decoding="async" src="assets/logos/defense-d.webp" class="d" width="155" height="150" alt="وزارة الدفاع" />
+              </li>
+              <li style="--w:90px">
+                <img loading="lazy" decoding="async" src="assets/logos/sports-c.webp" class="c" width="160" height="150" alt="وزارة الرياضة" />
+                <img loading="lazy" decoding="async" src="assets/logos/sports-d.webp" class="d" width="160" height="150" alt="وزارة الرياضة" />
+              </li>
+              <li style="--w:147px">
+                <img loading="lazy" decoding="async" src="assets/logos/gaca-c.webp" class="c" width="340" height="120" alt="الهيئة العامة للطيران المدني" />
+                <img loading="lazy" decoding="async" src="assets/logos/gaca-d.webp" class="d" width="340" height="120" alt="الهيئة العامة للطيران المدني" />
+              </li>
+              <li style="--w:144px">
+                <img loading="lazy" decoding="async" src="assets/logos/sidf-c.webp" class="c" width="340" height="124" alt="صندوق التنمية الصناعية السعودي" />
+                <img loading="lazy" decoding="async" src="assets/logos/sidf-d.webp" class="d" width="340" height="124" alt="صندوق التنمية الصناعية السعودي" />
+              </li>
+              <li style="--w:164px">
+                <img loading="lazy" decoding="async" src="assets/logos/tourism-c.webp" class="c" width="340" height="96" alt="الهيئة السعودية للسياحة" />
+                <img loading="lazy" decoding="async" src="assets/logos/tourism-d.webp" class="d" width="340" height="96" alt="الهيئة السعودية للسياحة" />
+              </li>
+              <li style="--w:77px">
+                <img loading="lazy" decoding="async" src="assets/logos/amaala-c.webp" class="c" width="138" height="150" alt="أمالا" />
+                <img loading="lazy" decoding="async" src="assets/logos/amaala-d.webp" class="d" width="138" height="150" alt="أمالا" />
+              </li>
+              <li style="--w:84px">
+                <img loading="lazy" decoding="async" src="assets/logos/interior-c.webp" class="c" width="150" height="150" alt="وزارة الداخلية" />
+                <img loading="lazy" decoding="async" src="assets/logos/interior-d.webp" class="d" width="150" height="150" alt="وزارة الداخلية" />
+              </li>
+              <li style="--w:164px">
+                <img loading="lazy" decoding="async" src="assets/logos/aramco-c.webp" class="c" width="340" height="96" alt="أرامكو السعودية" />
+                <img loading="lazy" decoding="async" src="assets/logos/aramco-d.webp" class="d" width="340" height="96" alt="أرامكو السعودية" />
+              </li>
+              <li style="--w:123px">
+                <img loading="lazy" decoding="async" src="assets/logos/stc-c.webp" class="c" width="301" height="150" alt="stc" />
+                <img loading="lazy" decoding="async" src="assets/logos/stc-d.webp" class="d" width="301" height="150" alt="stc" />
+              </li>
+              <li style="--w:102px">
+                <img loading="lazy" decoding="async" src="assets/logos/water-c.webp" class="c" width="205" height="150" alt="شركة المياه الوطنية" />
+                <img loading="lazy" decoding="async" src="assets/logos/water-d.webp" class="d" width="205" height="150" alt="شركة المياه الوطنية" />
+              </li>
+            </ul>
+            <ul>
+              <li style="--w:50px">
+                <img loading="lazy" decoding="async" src="assets/logos/modon-c.webp" class="c" width="90" height="150" alt="مدن" />
+                <img loading="lazy" decoding="async" src="assets/logos/modon-d.webp" class="d" width="90" height="150" alt="مدن" />
+              </li>
+              <li style="--w:107px">
+                <img loading="lazy" decoding="async" src="assets/logos/riyadh-mun-c.webp" class="c" width="227" height="150" alt="أمانة منطقة الرياض" />
+                <img loading="lazy" decoding="async" src="assets/logos/riyadh-mun-d.webp" class="d" width="227" height="150" alt="أمانة منطقة الرياض" />
+              </li>
+              <li style="--w:51px">
+                <img loading="lazy" decoding="async" src="assets/logos/kap-port-c.webp" class="c" width="91" height="150" alt="ميناء الملك عبدالعزيز" />
+                <img loading="lazy" decoding="async" src="assets/logos/kap-port-d.webp" class="d" width="91" height="150" alt="ميناء الملك عبدالعزيز" />
+              </li>
+              <li style="--w:153px">
+                <img loading="lazy" decoding="async" src="assets/logos/daco-c.webp" class="c" width="340" height="111" alt="مطارات الدمام" />
+                <img loading="lazy" decoding="async" src="assets/logos/daco-d.webp" class="d" width="340" height="111" alt="مطارات الدمام" />
+              </li>
+              <li style="--w:98px">
+                <img loading="lazy" decoding="async" src="assets/logos/labor-c.webp" class="c" width="189" height="150" alt="وزارة العمل والتنمية الاجتماعية" />
+                <img loading="lazy" decoding="async" src="assets/logos/labor-d.webp" class="d" width="189" height="150" alt="وزارة العمل والتنمية الاجتماعية" />
+              </li>
+              <li style="--w:109px">
+                <img loading="lazy" decoding="async" src="assets/logos/military-c.webp" class="c" width="233" height="150" alt="المؤسسة العامة للصناعات العسكرية" />
+                <img loading="lazy" decoding="async" src="assets/logos/military-d.webp" class="d" width="233" height="150" alt="المؤسسة العامة للصناعات العسكرية" />
+              </li>
+              <li style="--w:142px">
+                <img loading="lazy" decoding="async" src="assets/logos/naif-m.webp" class="c" width="340" height="128" alt="جامعة نايف العربية للعلوم الأمنية" />
+                <img loading="lazy" decoding="async" src="assets/logos/naif-m.webp" class="d" width="340" height="128" alt="جامعة نايف العربية للعلوم الأمنية" />
+              </li>
+              <li style="--w:99px">
+                <img loading="lazy" decoding="async" src="assets/logos/najran-c.webp" class="c" width="193" height="150" alt="جامعة نجران" />
+                <img loading="lazy" decoding="async" src="assets/logos/najran-d.webp" class="d" width="193" height="150" alt="جامعة نجران" />
+              </li>
+              <li style="--w:117px">
+                <img loading="lazy" decoding="async" src="assets/logos/almaarefa-c.webp" class="c" width="269" height="150" alt="جامعة المعرفة" />
+                <img loading="lazy" decoding="async" src="assets/logos/almaarefa-d.webp" class="d" width="269" height="150" alt="جامعة المعرفة" />
+              </li>
+              <li style="--w:94px">
+                <img loading="lazy" decoding="async" src="assets/logos/falcons-c.webp" class="c" width="175" height="150" alt="نادي الصقور السعودي" />
+                <img loading="lazy" decoding="async" src="assets/logos/falcons-d.webp" class="d" width="175" height="150" alt="نادي الصقور السعودي" />
+              </li>
+              <li style="--w:72px">
+                <img loading="lazy" decoding="async" src="assets/logos/jouf-c.webp" class="c" width="129" height="150" alt="أمانة الجوف" />
+                <img loading="lazy" decoding="async" src="assets/logos/jouf-d.webp" class="d" width="129" height="150" alt="أمانة الجوف" />
+              </li>
+              <li style="--w:101px">
+                <img loading="lazy" decoding="async" src="assets/logos/altanfeethi-c.webp" class="c" width="203" height="150" alt="التنفيذي" />
+                <img loading="lazy" decoding="async" src="assets/logos/altanfeethi-d.webp" class="d" width="203" height="150" alt="التنفيذي" />
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="wrap sc shp">
+        <div class="hd">
+          <div><h2>من المتجر</h2></div>
+          <p>معدات أصلية بسعر معلن شامل الضريبة.</p>
+          <div class="ctl" data-for="shr">
+            <button data-roll="shr:-1" aria-label="السابق">
+              <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
+            </button>
+            <button data-roll="shr:1" aria-label="التالي">
+              <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="rail" id="shr" data-crs>
+          <article class="ps-product">
+            <div class="ps-product__body">
+              <span class="ps-product__brand">Eaton</span>
+              <h3>
+                <a href="product.html?id=ups-9px">جهاز UPS إيتون 9PX بقدرة 6000 فولت أمبير أونلاين تحويل مزدوج، رف أو برج 3U مع كرت شبكة</a>
+              </h3>
+              <div class="ps-price"><span class="ps-num">17,250.00</span> ر.س <small>شامل الضريبة</small></div>
+            </div>
+            <div class="ps-product__media">
+              <img loading="lazy" decoding="async" src="assets/products/ups-9px.webp" alt="" />
+            </div>
+            <div class="ps-product__buy">
+              <button class="ps-btn ps-btn--primary" data-cart="ups-9px">أضف للسلة</button>
+              <button class="ps-btn ps-btn--icon" data-add="ups-9px" aria-label="أضف لطلب العرض" title="أضف لطلب العرض">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5" /></svg>
+              </button>
+              <button class="ps-btn ps-btn--icon" data-fav="ups-9px" aria-pressed="false" aria-label="المفضلة" title="المفضلة">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11z" /></svg>
+              </button>
+            </div>
+          </article>
+          <article class="ps-product">
+            <div class="ps-product__body">
+              <span class="ps-product__brand">Cisco</span>
+              <h3>
+                <a href="product.html?id=sw-9200">سويتش سيسكو Catalyst 9200L بـ 24 منفذ <bdi dir="ltr" class="nb">PoE+</bdi> و4 منافذ رفع 1G</a>
+              </h3>
+              <div class="ps-price"><span class="ps-num">11,126.25</span> ر.س <small>شامل الضريبة</small></div>
+            </div>
+            <div class="ps-product__media">
+              <img loading="lazy" decoding="async" src="assets/products/sw-9200.webp" alt="" />
+            </div>
+            <div class="ps-product__buy">
+              <button class="ps-btn ps-btn--primary" data-cart="sw-9200">أضف للسلة</button>
+              <button class="ps-btn ps-btn--icon" data-add="sw-9200" aria-label="أضف لطلب العرض" title="أضف لطلب العرض">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5" /></svg>
+              </button>
+              <button class="ps-btn ps-btn--icon" data-fav="sw-9200" aria-pressed="false" aria-label="المفضلة" title="المفضلة">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11z" /></svg>
+              </button>
+            </div>
+          </article>
+          <article class="ps-product">
+            <div class="ps-product__body">
+              <span class="ps-product__brand">Schneider Electric</span>
+              <h3>
+                <a href="product.html?id=tx-trihal">محول جاف مصبوب بالراتنج شنايدر إلكتريك Trihal بقدرة 1000 كيلو فولت أمبير مع حاوية IP31</a>
+              </h3>
+              <div class="ps-price"><span class="ps-num">195,000.00</span> ر.س <small>شامل الضريبة</small></div>
+            </div>
+            <div class="ps-product__media">
+              <img loading="lazy" decoding="async" src="assets/products/tx-trihal.webp" alt="" />
+            </div>
+            <div class="ps-product__buy">
+              <button class="ps-btn ps-btn--primary" data-cart="tx-trihal">أضف للسلة</button>
+              <button class="ps-btn ps-btn--icon" data-add="tx-trihal" aria-label="أضف لطلب العرض" title="أضف لطلب العرض">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5" /></svg>
+              </button>
+              <button class="ps-btn ps-btn--icon" data-fav="tx-trihal" aria-pressed="false" aria-label="المفضلة" title="المفضلة">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11z" /></svg>
+              </button>
+            </div>
+          </article>
+          <article class="ps-product">
+            <div class="ps-product__body">
+              <span class="ps-product__brand">Hikvision</span>
+              <h3><a href="product.html?id=cam-hik">كاميرا هيكفيجن أسطوانية IP بتقنية ColorVu بدقة 4 ميجابكسل</a></h3>
+              <div class="ps-price"><span class="ps-num">947.03</span> ر.س <small>شامل الضريبة</small></div>
+            </div>
+            <div class="ps-product__media">
+              <img loading="lazy" decoding="async" src="assets/products/cam-hik.webp" alt="" />
+            </div>
+            <div class="ps-product__buy">
+              <button class="ps-btn ps-btn--primary" data-cart="cam-hik">أضف للسلة</button>
+              <button class="ps-btn ps-btn--icon" data-add="cam-hik" aria-label="أضف لطلب العرض" title="أضف لطلب العرض">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5" /></svg>
+              </button>
+              <button class="ps-btn ps-btn--icon" data-fav="cam-hik" aria-pressed="false" aria-label="المفضلة" title="المفضلة">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11z" /></svg>
+              </button>
+            </div>
+          </article>
+          <article class="ps-product">
+            <div class="ps-product__body">
+              <span class="ps-product__brand">Cummins</span>
+              <h3><a href="product.html?id=gen-cummins">مولد ديزل كمنز C110D5 بقدرة 110 ك.ف.أ ثلاثي الأطوار</a></h3>
+              <div class="ps-price"><span class="ps-num">97,500.00</span> ر.س <small>شامل الضريبة</small></div>
+            </div>
+            <div class="ps-product__media">
+              <img loading="lazy" decoding="async" src="assets/products/gen-cummins.webp" alt="" />
+            </div>
+            <div class="ps-product__buy">
+              <button class="ps-btn ps-btn--primary" data-cart="gen-cummins">أضف للسلة</button>
+              <button class="ps-btn ps-btn--icon" data-add="gen-cummins" aria-label="أضف لطلب العرض" title="أضف لطلب العرض">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5" /></svg>
+              </button>
+              <button class="ps-btn ps-btn--icon" data-fav="gen-cummins" aria-pressed="false" aria-label="المفضلة" title="المفضلة">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11z" /></svg>
+              </button>
+            </div>
+          </article>
+          <article class="ps-product">
+            <div class="ps-product__body">
+              <span class="ps-product__brand">Vertiv</span>
+              <h3>
+                <a href="product.html?id=ac-pdx">وحدة تكييف دقيق Vertiv Liebert PDX مدمجة بالتمدد المباشر 23 كيلوواط</a>
+              </h3>
+              <div class="ps-price">السعر عند الطلب</div>
+            </div>
+            <div class="ps-product__media">
+              <img loading="lazy" decoding="async" src="assets/products/ac-pdx.webp" alt="" />
+            </div>
+            <div class="ps-product__buy">
+              <button class="ps-btn ps-btn--secondary" data-add="ac-pdx">أضف لطلب العرض</button>
+              <button class="ps-btn ps-btn--icon" data-fav="ac-pdx" aria-pressed="false" aria-label="المفضلة" title="المفضلة">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11z" /></svg>
+              </button>
+            </div>
+          </article>
+          <article class="ps-product">
+            <div class="ps-product__body">
+              <span class="ps-product__brand">Vertiv</span>
+              <h3>
+                <a href="product.html?id=ups-gxt5">جهاز UPS فيرتيف ليبرت GXT5 بقدرة 3000 فولت أمبير أونلاين تحويل مزدوج، رف أو برج 2U</a>
+              </h3>
+              <div class="ps-price"><span class="ps-num">13,349.99</span> ر.س <small>شامل الضريبة</small></div>
+            </div>
+            <div class="ps-product__media">
+              <img loading="lazy" decoding="async" src="assets/products/ups-gxt5.webp" alt="" />
+            </div>
+            <div class="ps-product__buy">
+              <button class="ps-btn ps-btn--primary" data-cart="ups-gxt5">أضف للسلة</button>
+              <button class="ps-btn ps-btn--icon" data-add="ups-gxt5" aria-label="أضف لطلب العرض" title="أضف لطلب العرض">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5" /></svg>
+              </button>
+              <button class="ps-btn ps-btn--icon" data-fav="ups-gxt5" aria-pressed="false" aria-label="المفضلة" title="المفضلة">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11z" /></svg>
+              </button>
+            </div>
+          </article>
+          <article class="ps-product">
+            <div class="ps-product__body">
+              <span class="ps-product__brand">APC</span>
+              <h3>
+                <a href="product.html?id=ups-smt">جهاز UPS أيه بي سي سمارت 3000 فولت أمبير لاين إنترأكتيف برجي مع شاشة LCD وسمارت كونكت</a>
+              </h3>
+              <div class="ps-price"><span class="ps-num">8,653.50</span> ر.س <small>شامل الضريبة</small></div>
+            </div>
+            <div class="ps-product__media">
+              <img loading="lazy" decoding="async" src="assets/products/ups-smt.webp" alt="" />
+            </div>
+            <div class="ps-product__buy">
+              <button class="ps-btn ps-btn--primary" data-cart="ups-smt">أضف للسلة</button>
+              <button class="ps-btn ps-btn--icon" data-add="ups-smt" aria-label="أضف لطلب العرض" title="أضف لطلب العرض">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5" /></svg>
+              </button>
+              <button class="ps-btn ps-btn--icon" data-fav="ups-smt" aria-pressed="false" aria-label="المفضلة" title="المفضلة">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11z" /></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+        <a class="more" href="shop.html">ادخل المتجر<svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+      </section>
+      <section class="cq">
+        <div class="cq__h"><h2>عندك مشروع؟ ابدأ بنوع العمل.</h2><p>اختر، ونفتح لك طلب العرض جاهزاً.</p></div>
+        <ul>
+          <li>
+            <button data-scope="sup">
+              <b>توريد فقط</b>
+              <span>المواد مع أوراق المصنّع</span>
+              <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
+          </li>
+          <li>
+            <button data-scope="ins">
+              <b>توريد وتركيب</b>
+              <span>المواد وفريق التركيب</span>
+              <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
+          </li>
+          <li>
+            <button data-scope="all">
+              <b>توريد وتركيب وتشغيل</b>
+              <span>مع الاختبار والتشغيل والتسليم الموثق</span>
+              <svg class="ps-icon ps-icon--dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
+          </li>
+        </ul>
+        <p class="cq__t">أو كلّم المكتب الفني: <a href="tel:+966112774670"><bdi dir="ltr">011 277 4670</bdi></a></p>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="ft ft__g">
+        <section class="ft__c">
+          <h2>عن الشركة</h2>
+          <p>شركة سعودية لهندسة الطاقة والكهرباء، تأسست في الرياض عام 2014.</p>
+          <a class="ps-btn ps-btn--primary ps-btn--lg" href="quote.html">اطلب عرض سعر</a>
+        </section>
+        <section>
+          <h2>روابط</h2>
+          <ul>
+            <li>
+              <a href="about.html">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>عن الشركة</span>
+              </a>
+            </li>
+            <li>
+              <a href="services.html">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>الخدمات</span>
+              </a>
+            </li>
+            <li>
+              <a href="projects.html">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>المشاريع</span>
+              </a>
+            </li>
+            <li>
+              <a href="shop.html">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>المتجر</span>
+              </a>
+            </li>
+            <li>
+              <a href="contact.html">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>تواصل</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h2>المنتجات</h2>
+          <ul>
+            <li>
+              <a href="products.html#1">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>الطاقة والكهرباء</span>
+              </a>
+            </li>
+            <li>
+              <a href="products.html#2">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>السلامة والأمن</span>
+              </a>
+            </li>
+            <li>
+              <a href="products.html#3">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>الشبكات والاتصالات</span>
+              </a>
+            </li>
+            <li>
+              <a href="products.html#4">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>المباني الذكية</span>
+              </a>
+            </li>
+            <li>
+              <a href="products.html#5">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>الصوتيات والمرئيات</span>
+              </a>
+            </li>
+            <li>
+              <a href="products.html#6">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <span>الرعاية الصحية والمرافق</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="ft__t">
+          <h2>تواصل معنا</h2>
+          <ul>
+            <li>
+              <a href="tel:+966112774670">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z" /></svg>
+                <span><bdi dir="ltr">011 277 4670</bdi></span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:info@powersourcesa.com">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6" /></svg>
+                <span><bdi dir="ltr">info@powersourcesa.com</bdi></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Power+Source+6857+Bahr+Al+Arab+St+Al+Yarmouk+Riyadh" target="_blank" rel="noopener">
+                <svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z" /><circle cx="12" cy="9" r="2.5" /></svg>
+                <span>مبنى 6857، شارع بحر العرب، حي اليرموك، الرياض</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="ft__b">
+        <div class="ft ft__l">
+          <nav class="ft__p" aria-label="الخصوصية والأمان">
+            <a href="privacy.html">سياسة الخصوصية</a>
+            <a href="security.html">الأمان</a>
+            <button data-ckset>ملفات الارتباط</button>
+          </nav>
+          <p class="ft__d">تصميم <b>أسماء عثمان</b></p>
+        </div>
+      </div>
+    </footer>
+    <nav class="ps-bottombar" aria-label="تنقل الهاتف"><a href="index.html" aria-current="page"><svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-6v-6h-4v6H4z" /></svg>الرئيسية</a><a href="products.html"><svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 5 14h6l-1 8 8-12h-6z" /></svg>المنتجات</a><a href="shop.html"><svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" /></svg>المتجر</a><a href="cart.html"><svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h3l2.5 11H18l2.5-8H7" /><circle cx="9.5" cy="19.5" r="1.5" /><circle cx="16.5" cy="19.5" r="1.5" /></svg>السلة<b data-n="c"></b></a><a href="#q"><svg class="ps-icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5" /></svg>طلب العرض<b data-n="q"></b></a></nav>
+    <button class="up" data-up aria-label="إلى أعلى الصفحة" title="إلى أعلى الصفحة" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
+    </button>
+    <dialog class="ps-dialog ps-drawer" id="dq" aria-labelledby="dqh"></dialog>
+    <div class="ps-toast" id="toast" role="status" hidden></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
